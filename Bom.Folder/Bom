@@ -1,1 +1,47 @@
+Sodastream - CO2 60L quick connect gas refill cylinder for carbonating machine Quick Connect Cylinder: (https://www.amazon.ca/Sodastream-connect-cylinder-carbonating-Cylinder/dp/B0B295Z1ZJ/ref=asc_df_B0B295Z1ZJ?mcid=72b479294fad3e4883957dfa40bf61a7&tag=googleshopc0c-20&linkCode=df0&hvadid=706755918907&hvpos=&hvnetw=g&hvrand=6913949369092487164&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9000919&hvtargid=pla-1711592914259&hvcampaign=21500495951&hvocijid=6913949369092487164-B0B295Z1ZJ-&hvexpln=0&gad_source=1&th=1)
+            Cost: $39.99 before Tax
+
+3d Printed parts
+            https://craftcloud3d.com/en/upload
+
+Pepsi drink mix
+            https://sodastream.ca/products/pepsi%C2%AE-drink-mix-440ml?gad_source=1&gad_campaignid=24218423221&gbraid=0AAAAADnL0jtwp3LrqykytwW6cDUMWKJPE&gclid=Cj0KCQiA8aTYBhCvARIsAJFINlfmuSOsovhSmwyIF4cZqpXmj8OcTFCFkzDJee5mrjkA_3AzCGO3e4UaAgGOEALw_wcB
+          Cost: 4.99
+
+Tubing for Co2
+            https://www.amazon.ca/Inside-Diameter-Suitable-Systems-Engines/dp/B09KRVK9M9/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.-mDE9-wyFtN3RAmiUHnSWr_Z3RHkNdeeSxK9tREBpfhuBYsFE__5Sf9KDpRlM7OGutrGQPLNu8NItk8WSyOqd_5m3GhiqknAUs8nd4HdF46gZSba9zq_JoY6EfB6EZtKoRNLdr4eMA0Fci4xKCUjI4yCxbZkI0v5-1er1eGLz37kczPIrm4htUS0CETMXH2JI6vXo3pm1e1mb7z49Pcg6TPoR-l3YPCM5f5uZQ20THJMRTjWvKkr9iAQOPLrr6RQ75c2r2IsJVqefIJZjwiA21Yc_Gu68tr4Xdf-iMDSK0k.tWVRgUJ03fk1QKfwE6FbmzOKtQMB1yUOixGAisK9Aik&dib_tag=se&keywords=5%2F16%2Bid%2Bclear%2Bfuel%2Bline&qid=1795836631&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+          Cost: 17.98
+
+Tubing for drinks
+            https://www.amazon.ca/Grade-Silicone-Rubber-Flexible-Brewing/dp/B0F1385YJ7/ref=asc_df_B0CKYX8S75?mcid=068cf220b3023d1297359d659897ad1f&tag=googleshopc0c-20&linkCode=df0&hvadid=706827341462&hvpos=&hvnetw=g&hvrand=1331840221374608724&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9000919&hvtargid=pla-2299289210339&hvcampaign=21504451807&hvocijid=1331840221374608724-B0CKYX8S75-&hvexpln=0&gad_source=1&th=1
+          Cost: 9.99
+
+Screen For It 
+            https://ca.robotshop.com/products/7-in-hdmi-lcd-1024x600-ips-capacitive-touch-screen?gad_source=1&gad_campaignid=20151185247&gbraid=0AAAAAD_f_xxt9o8gEGInWsqR2CqUNXWom&gclid=Cj0KCQiA8aTYBhCvARIsAJFINlcjN28aqb0LoBBdjxPgY3F_7XulUl8bQo0ngA4l6wlcAI1UkSS-KFYaAuz_EALw_wcB
+          Cost:$68.56
+
+ESP32-S3 dev board + female headers	1	Socketed on your PCB (or something; I don't know if I have to make it myself or what)
+
+Peristaltic pump, 12V (Adafruit 1150)	3	One per syrup
+
+Diaphragm pump, 12V, food-grade, ~1.3 L/min	1	Water
+
+Logic-level N-MOSFET, TO-220	5	4 pumps plus 1 spare valve channel. Check the datasheet's on-resistance at a 3.3V gate
+
+Flyback diode (1N5819 or 1N4007)	5	One across each pump or valve
+
+Resistors	5 each	About 100-220 Ω gate, 10 kΩ pull-down
+
+12V DC supply, barrel jack	1	Worst case is about 2 A (3 × 0.3 A + 1.1 A), so 3 A is the floor and 5 A is comfortable
+
+5V buck converter module, 2 A or more	1	Powers the ESP32 and screen from 12V
+
+Resettable fuse and bulk capacitor	1 each	On the 12V input
+
+Screw terminals and barrel jack	as needed	Pump and valve connections
+
+Food-grade silicone tubing, barbed fittings, one-way check valves	as needed	Check valves stop drips
+
+Water reservoir	1	Buy a ready-made food-safe tank and model it in CAD
+
 
