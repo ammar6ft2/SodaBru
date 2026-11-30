@@ -1,3 +1,4 @@
+
 Sodastream - CO2 60L quick connect gas refill cylinder for carbonating machine Quick Connect Cylinder: (https://www.amazon.ca/Sodastream-connect-cylinder-carbonating-Cylinder/dp/B0B295Z1ZJ/ref=asc_df_B0B295Z1ZJ?mcid=72b479294fad3e4883957dfa40bf61a7&tag=googleshopc0c-20&linkCode=df0&hvadid=706755918907&hvpos=&hvnetw=g&hvrand=6913949369092487164&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9000919&hvtargid=pla-1711592914259&hvcampaign=21500495951&hvocijid=6913949369092487164-B0B295Z1ZJ-&hvexpln=0&gad_source=1&th=1)
             Cost: $39.99 before Tax
 
@@ -13,35 +14,76 @@ Tubing for Co2
           Cost: 17.98
 
 Tubing for drinks
-            https://www.amazon.ca/Grade-Silicone-Rubber-Flexible-Brewing/dp/B0F1385YJ7/ref=asc_df_B0CKYX8S75?mcid=068cf220b3023d1297359d659897ad1f&tag=googleshopc0c-20&linkCode=df0&hvadid=706827341462&hvpos=&hvnetw=g&hvrand=1331840221374608724&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9000919&hvtargid=pla-2299289210339&hvcampaign=21504451807&hvocijid=1331840221374608724-B0CKYX8S75-&hvexpln=0&gad_source=1&th=1
-          Cost: 9.99
+            https://www.walmart.ca/en/ip/Unique-Bargains-2mm-x-4mm-Heat-Resistant-Soft-Silicone-Tube-Hose-Pipe-2-Meter-Long-Clear/17TB0KMS1KK1?selectedSellerId=45016342357C4421B21D16714EBD27C7
+            Cost: 10.49
 
 Screen For It 
             https://ca.robotshop.com/products/7-in-hdmi-lcd-1024x600-ips-capacitive-touch-screen?gad_source=1&gad_campaignid=20151185247&gbraid=0AAAAAD_f_xxt9o8gEGInWsqR2CqUNXWom&gclid=Cj0KCQiA8aTYBhCvARIsAJFINlcjN28aqb0LoBBdjxPgY3F_7XulUl8bQo0ngA4l6wlcAI1UkSS-KFYaAuz_EALw_wcB
           Cost:$68.56
 
-ESP32-S3 dev board + female headers	1	Socketed on your PCB (or something; I don't know if I have to make it myself or what)
+ESP32-S3 dev board 
+             https://www.amazon.ca/Freenove-ESP32-S3-WROOM-Dual-core-Microcontroller-Wireless/dp/B0FRRH9NCP/ref=asc_df_B0DHJYR4D4?mcid=5ffec1db33f434dea18224cb8a1b199f&tag=googleshopc0c-20&linkCode=df0&hvadid=719720966306&hvpos=&hvnetw=g&hvrand=6682300230116336100&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9000919&hvtargid=pla-2395481113394&hvcampaign=21500527628&hvocijid=6682300230116336100-B0DHJYR4D4-&hvexpln=0&gad_source=1&th=1
+            Cost:22.80
+Female headers
+            https://makerstore.ca/products/break-away-single-row-round-headers-machine-pin-female-0-1-2-54mm
+            Cost: 1.99
 
 Peristaltic pump, 12V (Adafruit 1150)	3	One per syrup
+            https://canada.newark.com/adafruit/1150/pump/dp/42X0737
+            Cost: 33.99
 
 Diaphragm pump, 12V, food-grade, ~1.3 L/min	1	Water
+            https://www.walmart.ca/en/ip/Unique-Bargains-DC-6V-400mA-1300ml-Water-Flow-Self-Priming-Diaphragm-Micro-Water-Pump/1PPV8OJX6WTI
+            Cost: 21.49
 
-Logic-level N-MOSFET, TO-220	5	4 pumps plus 1 spare valve channel. Check the datasheet's on-resistance at a 3.3V gate
+Logic-level N-MOSFET, TO-220	5
+            https://www.pcboard.ca/irlz44n-n-channel-mosfet
+            Cost: 1.73 per diode
+                        
+Flyback diode 1N5819	5	One across each pump or valve
+            https://www.digikey.ca/en/products/detail/diotec-semiconductor/1N5819/13164178?gclsrc=aw.ds&gad_source=4&gad_campaignid=17336435733&gbraid=0AAAAADrbLljVAcWAfPts3Dl8DJEE5OWP5&gclid=CjwKCAiAt6_YBhA7EiwAeGntHLw4vyV2AcyiqFn5BFTZAytBoUDjMLX8vs3c2k84r7kVqqa8VoAGnhoCwHMQAvD_BwE
+            Cost: 0.43 per diode
 
-Flyback diode (1N5819 or 1N4007)	5	One across each pump or valve
+Resistors: 5 each, 100- 220 Ω gate
+            https://www.digikey.ca/en/products/detail/koa-speer-electronics-inc/CFS1-4CT52R221J/13537351?gclsrc=aw.ds&gad_source=4&gad_campaignid=17336435733&gbraid=0AAAAADrbLlhRvQ0QGbTS244CjSPIBskA4&gclid=CjwKCAiAlKrYBhBuEiwA4o3xo3cmkb0bvOpdiuNV93ZnaxLgIy8XGR-iymdYvKrWgCaRq5Vqa7YDFhoCABQQAvD_BwE
+            Cost: 0.16 Each
 
-Resistors	5 each	About 100-220 Ω gate, 10 kΩ pull-down
+10 kΩ pull-down
+            https://www.digikey.ca/en/products/detail/yageo/CFR-25JB-52-10K/338?gclsrc=aw.ds&gad_source=4&gad_campaignid=23158240004&gbraid=0AAAAADrbLlgcL5s_eaaeLhOkIlWm4-y-s&gclid=CjwKCAiAt6_YBhA7EiwAeGntHCPosPaYl5Y3uvUm7I6Eu6x5KoXkFMa_8d9toS5_uciHDZWxMrGl9RoCQT4QAvD_BwE
+            Cost: 0.16 Each
 
 12V DC supply, barrel jack	1	Worst case is about 2 A (3 × 0.3 A + 1.1 A), so 3 A is the floor and 5 A is comfortable
+            https://www.amazon.ca/5-5x2-1mm-Converter-Transformer-Surveillance-External/dp/B07GFFG1BQ/ref=asc_df_B07GFFG1BQ?mcid=4611ec2b8375313bb9e5112000950d2a&tag=googleshopc0c-20&linkCode=df0&hvadid=706725384648&hvpos=&hvnetw=g&hvrand=17264971287930556643&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9000919&hvtargid=pla-1664473393103&hvcampaign=21500547824&hvocijid=17264971287930556643-B07GFFG1BQ-&hvexpln=0&gad_source=4&th=1
+            Cost: 14.95
 
 5V buck converter module, 2 A or more	1	Powers the ESP32 and screen from 12V
+            https://www.amazon.ca/Lysignal-LM2596-Supply-Adjustable-Converter/dp/B074J4NXCM/ref=asc_df_B074J4NXCM?mcid=d052ed69b65030ed8ee76310eb805988&tag=googleshopc0c-20&linkCode=df0&hvadid=706724917107&hvpos=&hvnetw=g&hvrand=1965071569191168233&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9000919&hvtargid=pla-442883305137&hvcampaign=21500527571&psc=1&hvocijid=1965071569191168233-B074J4NXCM-&hvexpln=0&gad_source=4            
+            Cost: 2.41
 
 Resettable fuse and bulk capacitor	1 each	On the 12V input
+            https://www.digikey.ca/en/products/detail/bourns-inc/MF-R400/259976?gclsrc=aw.ds&gad_source=4&gad_campaignid=20572521725&gbraid=0AAAAADrbLljyD7Nh9S9El_9C_D_grz-Mh&gclid=CjwKCAiAt6_YBhA7EiwAeGntHNSj-G7RRnsgTbkRxQCRpg2MNArEjahrokv9gzBxSrNbMFijcc78LhoCKlUQAvD_BwE
+            Cost: 0.92
 
-Screw terminals and barrel jack	as needed	Pump and valve connections
+Screw terminals	as needed	Pump and valve connections
+            https://www.digikey.ca/en/products/detail/sparkfun-electronics/21505/18635158
+            Cost: 2.32 
+Co2 Regulator
+            https://www.amazon.ca/Regulator-Pressure-Adapter-Versatile-3-7x3-4in/dp/B0D6P7STM7/ref=asc_df_B0D6P7STM7?mcid=8cc01a525f8f3387bed832bd67c1409c&tag=googleshopc0c-20&linkCode=df0&hvadid=706745545417&hvpos=&hvnetw=g&hvrand=2604062013543578485&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9000919&hvtargid=pla-2591721043632&hvcampaign=21500495981&psc=1&hvocijid=2604062013543578485-B0D6P7STM7-&hvexpln=0&gad_source=4
+            Cost: 37.39
+All-lock gas disconnect
+            https://www.walmart.ca/en/ip/Solenoid-Valve-for-Aquarium-CO2-System-Regulator-DC-12V-Output-Connect-M10-1-External-Thread-Single-Head-Noiseless-Low-Temperature-Version/36S8APHPV8D1?selectedSellerId=181834F277B349ED823D8635B874F3AB
+            Cost $17.74 
+Analog Pressure Transducer
+            https://www.digikey.ca/en/products/detail/seeed-technology-co-ltd/114991178/7387419
+            Cost 22.01
 
-Food-grade silicone tubing, barbed fittings, one-way check valves	as needed	Check valves stop drips
-
-Water reservoir	1	Buy a ready-made food-safe tank and model it in CAD
+one-way check valves
+            https://www.amazon.ca/MUSISALY-One-Way-Fluorine-Non-Return-Plumbing/dp/B0DP9KBHNZ/ref=asc_df_B0DP9KBHNZ?mcid=181e4dc4af7733c89a3e95449b82bce9&tag=googleshopc0c-20&linkCode=df0&hvadid=753690343360&hvpos=&hvnetw=g&hvrand=5958211179656275628&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9000919&hvtargid=pla-2445525140522&hvcampaign=21504451831&psc=1&hvocijid=5958211179656275628-B0DP9KBHNZ-&hvexpln=0&gad_source=4
+            Cost: 7.39
+Water reservoir
+            https://www.google.com/search?sca_esv=d82a5cb0a0bb082a&rlz=1C1ONGR_enCA1140CA1141&sxsrf=AKL5yDhWYpYvbOWa4E0fyqHWRhit5ZeCBg%3A1796010116081&q=food+safe+water+reservoir+1L&source=lnms&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_kNo0J7LRbgf5U9cgi9kOJRhZo2b70ls_k56Dkh0A5OtJeKKjGUcvP68oeS3McamZpJabDt_LEmNzDn_2Co2ARmaR2zMciQkVavL-gAiFC8zN2RU0bvBxy0L7xhuq6IEpWkTIda6gRuB68mMvwcQsNcYA6U-pGFuQpSBVKnxygl8q7vXXwZiE2Iq0lUk_617ukDqug5Q&ved=1t%3A200715&ictx=111&biw=1920&bih=911&dpr=1&mstk=AUtExfAUpGfyTqEAWHzG1ghJX0Ur_sub9vh6eCmrEt7QevjICsKLmafTs-UXMb1Hm7-jYWylVXrywrsBHsBXwAf2t7oIeDC_xZNhmaGP_sA_8_-gy8lGtkBw7uQAF0DqfkGZ_rmFQ6h6cRvTPZRrZ_lcZjLRtBwhXHVHeGFjhHF4eXZDkFrTISjhxSesET2td4CtF4yIv3iEiKYzIz-wi8vdIVPsodACSmEnpEXpL4oNTQwaI-9y6RewfekIm5N73MdHMuNl2tNaWRUu_ipGKTXT4bX9AcQd5dUgPok1BQO3cTU1KT6gU0MBXouPafJ9C-x-cHjvqwBKQ57FLReUMV0T4_SNmyiGIw0eCw&csuir=1&udm=50&aioh=3&mtid=5fAMa_arEpy3ruEP962S2As#aof=1
+            Cost: 30.00
+Syrup Review 
+            https://www.amazon.ca/Zelvot-BPA-Free-Collapsible-Hydration-Backpack/dp/B0FLXVB9CC?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A67JNTX8KTGG
 
 
